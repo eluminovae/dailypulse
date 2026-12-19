@@ -1,0 +1,52 @@
+import type { Task } from '../types';
+
+export const mockTasks: Task[] = [
+  {
+    id: 'task-1',
+    title: 'Finish project proposal',
+    type: 'main',
+    difficulty: 'hard',
+    status: 'active',
+    dueDate: '2026-12-22',
+    dueTime: '18:00',
+    tags: ['work', 'deadline'],
+  },
+  {
+    id: 'task-2',
+    title: 'Morning jog',
+    type: 'side',
+    difficulty: 'easy',
+    status: 'active',
+    dueDate: '2026-12-21',
+    dueTime: '07:00',
+    tags: ['health'],
+  },
+  {
+    id: 'task-3',
+    title: 'Buy groceries',
+    type: 'side',
+    difficulty: 'micro',
+    status: 'active',
+    dueDate: '2026-12-19',
+    dueTime: '20:00',
+    tags: ['personal'],
+  },
+  {
+    id: 'task-4',
+    title: 'Study TypeScript advanced',
+    type: 'main',
+    difficulty: 'medium',
+    status: 'done',
+    dueDate: '2026-12-18',
+    tags: ['learning'],
+  },
+  {
+    id: 'task-5',
+    title: 'Clean the apartment',
+    type: 'side',
+    difficulty: 'medium',
+    status: 'done',
+    dueDate: '2026-12-18',
+    tags: ['home'],
+  },
+];

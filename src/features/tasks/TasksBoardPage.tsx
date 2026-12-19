@@ -1,3 +1,5 @@
+import { TasksBoard } from './TasksBoard';
+
 export default function TasksBoardPage() {
-  return <div>Tasks Board</div>
+  return <TasksBoard />;
 }
